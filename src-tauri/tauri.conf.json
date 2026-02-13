@@ -1,5 +1,4 @@
 {
-  "$schema": "https://raw.githubusercontent.com/nicerplan/tauri/dev/tooling/cli/schema.json",
   "productName": "Tower",
   "version": "0.1.0",
   "identifier": "com.rheaimpact.tower",
@@ -10,7 +9,6 @@
     "frontendDist": "../dist"
   },
   "app": {
-    "title": "Tower",
     "windows": [
       {
         "title": "Tower",
